@@ -1,0 +1,54 @@
+[gd_scene load_steps=2 format=3 uid="uid://bhgmlsn68qel2"]
+
+[ext_resource type="Script" path="res://windows/main-menu/main_menu.gd" id="1_daq1p"]
+
+[node name="main-menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_daq1p")
+
+[node name="background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.332284, 0.31756, 0.321285, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="buttons-container" type="VBoxContainer" parent="background"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="play-btn" type="Button" parent="background/buttons-container"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "play"
+
+[node name="settings-btn" type="Button" parent="background/buttons-container"]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "settings"
+
+[node name="quit-btn" type="Button" parent="background/buttons-container"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "quit"

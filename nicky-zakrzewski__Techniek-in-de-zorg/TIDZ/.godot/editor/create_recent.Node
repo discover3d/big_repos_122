@@ -1,0 +1,14 @@
+Node
+Node2D
+AnimationPlayer
+ColorRect
+CanvasLayer
+TextureRect
+Container
+Label
+Button
+Timer
+CollisionShape2D
+Area2D
+CharacterBody2D
+TileMap
